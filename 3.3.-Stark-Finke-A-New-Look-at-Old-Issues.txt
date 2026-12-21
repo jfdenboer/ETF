@@ -1,0 +1,730 @@
+TEXT TRANSCRIPTION — SOURCE PDF
+Original file: 3.3.-Stark-Finke-A-New-Look-at-Old-Issues.pdf
+Rodney Stark and Roger Finke — Chapter 1: A New Look at Old Issues, book pages 27–41.
+Transcription note: OCR from scanned book pages; obvious recognition errors corrected against the scans. Running headers and the blank facing page are omitted; original book page markers, paragraphing, line-end hyphenation, citations and the visible note marker are retained. The text of note 1 is not present in the PDF excerpt. Minor OCR errors may remain.
+
+===== BOOK PAGE 27 =====
+
+CHAPTER 1
+
+A New Look at Old Issues
+
+An immense intellectual shift is taking place in the social scientific study of reli-
+gion. During the past few years, many of its most venerated theoretical posi-
+tions—faithfully passed down from the famous founders of the field—have
+been overturned. The changes have become so dramatic and far-reaching that
+R. Stephen Warner identified them “as a paradigm shift in progress” (1993,
+1044), an assessment that since then “has been spectacularly fulfilled,” accord-
+ing to Andrew Greeley (1996, 1).
+
+As is typical in science, the emergence of a new paradigm rests on both an
+empirical and a theoretical basis (Greeley 1996; Warner 1993). As described in
+the introduction, there has been a resurgence in research on religious topics and
+a substantial number of well-established facts have been accumulated. Most of
+these have turned out to be inconsistent with the old paradigm, and in response
+to the growing incompatibility between fact and traditional theory, new theories
+have been constructed to interpret the empirical literature. These incorporate
+new insights, some of them imported from other branches of social science.
+
+Given that we have played an active part in empirical studies of religious
+phenomena and have led the way in developing new theories, it seemed appro-
+priate to gather our many scattered works into an integrated and synthetic pres-
+entation. What follows is not, however, a collection of our recent essays. Rather,
+most of the chapters integrate a variety of studies, by us and by others, into
+what we hope are coherent syntheses reflecting our current positions. Indeed,
+we caution those most familiar with our publications not to assume that they al-
+ready know what we have to say here.
+
+This chapter contrasts elements of the new and old paradigms and, in doing
+so, serves as an overview of the remainder of the book.
+
+===== BOOK PAGE 28 =====
+
+ELEMENTS OF THE OLD PARADIGM
+
+In the beginning, religion was a central concern of social scientists. Adam
+Smith, David Hume, Auguste Comte, Karl Marx, Friedrich Engels, Herbert
+Spencer, Edward Tyler, Max Weber, Ernst Troeltsch, Emile Durkheim, William
+James, Lucien Lévy-Bruhl, Carl Jung, and Sigmund Freud each wrote exten-
+sively about religious phenomena—a corpus of “theorizing” that was for gen-
+erations the received wisdom on the subject. Indeed, although these founders of
+social science disagreed about many things, with the exception of Adam Smith,
+and to a lesser extent Max Weber and Ernst Troeltsch, there was remarkable
+consensus among them on key issues concerning religion.
+
+First, it has been asserted that religion is false and harmful. It is claimed that
+religion harms the individual because it impedes rational thought and harms
+society because it sanctifies tyrants.
+
+The introduction reviewed three centuries of claims that the causes of reli-
+gion reside in abnormal psychology. Chapter 2 conclusively dismisses the thesis
+that religion is irrational. But of at least equal importance to the old paradigm
+is the claim that religion must always serve the ruling elite and facilitate ex-
+ploitation of the masses. According to Marx and Engels, religion “is a great re-
+tarding force, is the vis inertiae of history” (1964, 313); as they put it in the Commu-
+nist Manifesto, “the parson has ever gone hand in hand with the landlord” (1964,
+89). Given the general acceptance of such views, it has been a virtual article of
+social scientific faith that religious movements typically are reactionary re-
+sponses against enlightenment and progress. Thus, the recent growth of evan-
+gelical Protestant groups is dismissed as a “flight from modernity” by the con-
+temporary heirs of the received wisdom (Bruce 1986; Hunter 1983; 1987)—that
+people who feel threatened by the erosion of traditional morality are flocking to
+religious havens. American evangelical Protestant churches “are like besieged
+fortresses, and their mood tends toward a militancy that only superficially cov-
+ers an underlying sense of panic,” according to Peter Berger (1969, 11).
+
+A corollary of this line of analysis is that, in addition to being harmful, reli-
+gion serves as a painkiller for frustration, deprivation, and suffering. The
+influential German sociologist Georg Simmel pronounced religion “a sedative
+for the turbulence of the soul” ([ca. 1905] 1959, 32). As Kingsley Davis ex-
+plained:
+
+[T]he ego can stand only a certain amount of frustration.... The culture that
+drives him to seek goals that he cannot reach also, for the sake of sanity, provides
+him with goals that anybody can reach. These are goals that transcend the world
+of actual experience, with the consequence that no evidence to attain them can
+be conclusive. If the individual believes he has gained them, that is sufficient. All
+he needs is sufficient faith, and faith feeds on subjective need. The greater his dis-
+appointment in this life, the greater his faith in the next. (Davis 1949, 532)
+
+Marx put it rather more succinctly, identifying religion as opium, a view that
+prompted his collaborator Friedrich Engels to claim that early Christianity “first
+
+===== BOOK PAGE 29 =====
+
+appeared as a religion of slaves and emancipated slaves, of poor people de-
+prived of all rights, of peoples subjugated and dispersed by Rome” (Marx and
+Engels 1964, 316). Hence, the received wisdom: religion appeals most strongly
+to the lower classes.
+
+The second key element of the old paradigm is that religion is doomed.
+
+As the social sciences emerged in the wake of the “Enlightenment,” the
+leading figures eagerly proclaimed the demise of religion. “The philosophers of
+the eighteenth century explained in a very simple manner the gradual decay of
+religious faith. Religious zeal, said they, must necessarily fail the more generally
+liberty is established and knowledge diffused,” Alexis de Tocqueville observed
+in Democracy in America ([1840] 1954, 2: 319).
+
+This came to be known as the “secularization thesis”: that in response to
+modernization, “religious institutions, actions, and consciousness, [will] lose their
+social significance” (Wilson 1982, 149). Tocqueville, as we shall see, was virtually
+alone in his rejection of the secularization thesis—perhaps no other social sci-
+entific prediction enjoyed such nearly universal acceptance for so long. “The
+evolutionary future of religion is extinction,” Anthony F. C. Wallace, a promi-
+nent anthropologist, asserted in an undergraduate textbook. “Belief in supernat-
+ural beings and supernatural forces that affect nature without obeying nature’s
+laws will erode and become only an interesting historical memory.... Belief in
+supernatural powers is doomed to die out, all over the world, as the result of the
+increasing adequacy and diffusion of scientific knowledge” (1966, 265).
+
+A third basis of consensus among the founders of the social sciences was
+that religion is an epiphenomenon.
+
+Despite imputing so many harmful effects to religion, the founders clung to
+the claim that religion was not “real”—that it was but a reflection of more fun-
+damental social phenomena. “All religion ... is nothing but the fantastic reflec-
+tion in men’s minds of those external forces which control their daily lives,”
+Marx and Engels explained ([1878] 1964, 16): In Marxist analysis, these external
+forces are variously the mode of production, nature, and “the forces of history.”
+In similar fashion, in his famous study of suicide, although the topic of religion
+takes up a substantial portion of the book, Emile Durkheim ([1987] 1951) did
+not treat religion as something in itself, but only as an elaborate reflection of the
+more basic reality: degree of social integration (Stark and Bainbridge 1997).
+Seeking to explain why religious movements arise, Bryan Wilson invoked a
+litany of secular crises and disturbances:
+
+Change in the economic position of a particular group ... disturbance of normal
+social relations ... industrialization and urbanization; the failure of the social sys-
+tem to accommodate particular age, sex and status groups.... Particular groups
+are rendered marginal by some process of social change. ... Insecurity, differential
+status anxiety, cultural neglect, prompt a need for readjustment. (Wilson 1967, 31)
+
+Over the decades, this tendency of social scientists always to seek more “fun-
+damental”—that is, material and secular—causes of all things religious has be-
+
+===== BOOK PAGE 30 =====
+
+come such a basic assumption that it is routinely invoked by the news media.
+Among the more common suggestions as to why evangelical churches grow are
+repressed sexuality, divorce, urbanization, racism, sexism, status anxieties, and
+rapid social change. Never do proponents of the old paradigm even explore
+possible religious explanations: for example, that people are drawn to the evan-
+gelical churches by a superior religious product. From their viewpoint, since all
+religions are false and all gods are imaginary, there can be no point in examin-
+ing whether some religions are more plausible and satisfying than others. One
+surely need not be a believer to see the absurdity of this position—imagine ap-
+plying it to science fiction novels or to horror movies.
+
+Fourth, proponents of the old paradigm rarely examine religion as a social
+phenomenon, as a property of groups or collectivities; instead, they treat it as
+fundamentally psychological.
+
+They often talk about religion in collective terms, but in the end they reduce
+it to mental states and do not use aggregate or group units of analysis. Discus-
+sions of sects, for example, typically devolve into studies of sectarian attitudes
+rather than comparisons of religious groups. Even when the object of study is a
+group (a specific sect, for example), the usual result is a case study utterly lacking
+in systematic comparisons with other groups. The founders of the social sciences
+rarely examined such things as the interplay among religious groups or varia-
+tions in religious social structures across societies, and their heirs seldom do so ei-
+ther. Even the “obvious” exceptions to this claim turn out not to be very excep-
+tional. Thus, when Durkheim devoted a book to the thesis that religion is, in
+effect, society worshipping itself, his research focused on the inner life of Aus-
+tralian aborigines, and his conclusions about such things as totemism would not
+have survived even rudimentary cross-cultural comparisons (Goldenweiser 1915;
+Runciman 1969; Evans-Pritchard 1981). Even when Max Weber attempted to
+trace the rise of capitalism to the “Protestant Ethic,” he for the most part con-
+ceived of that ethic as a psychological property of individuals (Hamilton 1996)—
+although, quite unlike most of his peers, he did attempt to contrast several soci-
+eties in terms of the presence of absence of this property. The writings of Marx
+and Engels on religion are also overwhelmingly psychological, despite their
+mandatory mentions of modes of production and social evolution. The com-
+plete version of Marx’s most famous observation on this subject is typical: “Reli-
+gion is the sigh of the oppressed creature, the heart of a heartless world, just as it
+is the spirit of a spiritless situation. It is the opium of the people” ([1844] 1964, 11).
+
+This tendency continues in the overwhelming preponderance in contempo-
+rary studies of research based on individuals rather than on groups. But no
+amount of surveys of individual opinions will reveal answers to questions such
+as why some new religions succeed, while most fail, or why rates of religious
+participation are so much higher in some societies than in others. These are not
+questions primarily about individuals and can only be answered adequately by
+reference to attributes of groups—in these instances, to attributes of new reli-
+gions or of societies.
+
+===== BOOK PAGE 31 =====
+
+Finally, to the extent that the founders of the social sciences did take any in-
+terest in religion as part of a social system (rather than of the individual con-
+sciousness), their primary concern was to condemn the harmful effects of reli-
+gious pluralism and to stress the superiority of monopoly faiths.
+
+Only monopolies, it was asserted, can sustain the unchallenged authority on
+which all religions depend. This was, of course, merely a variant of the old
+atheistic principle that “all refute all.” For, as Durkheim explained, where multi-
+ple religious groups compete, religion becomes open to question, dispute and
+doubt, and thereby “the less it dominates lives” ([1897] 1951, 159). Even with the
+contrary American example staring them in the face, those committed to the
+old paradigm continue to express their faith in this doctrine. “[P]luralism
+threatens the plausibility of religious belief systems by exposing their human
+origins,” writes Steve Bruce. “By forcing people to do religion as a matter of
+personal choice rather than as fate, pluralism universalizes ‘heresy.’ A chosen
+religion is weaker than a religion of fate because we are aware that we chose the
+gods rather than the gods choosing us” (1992, 170). Like Durkheim, Bruce con-
+forms to the practice of reducing a social phenomenon—competing religious
+groups—to its presumed psychological effects.
+
+THE EMERGENCE OF THE NEW PARADIGM
+
+The introduction described the formation of a subfield devoted to the social sci-
+entific study of religion. The rapid growth of this subfield during the 1950s and
+1960s produced a huge new body of research findings, many entirely inconsis-
+tent with the received wisdom. Thus, as early as 1973, Charles Y. Glock and
+Phillip E. Hammond recognized that the strain between the received theoreti-
+cal wisdom and the expanding corpus of research findings necessitated a new
+paradigm, albeit they were rather pessimistic that one soon would be forthcom-
+ing. However, slightly more than a decade later, introducing a volume of essays
+that attempted to explain the failure of the secularization thesis, Hammond rec-
+ognized that the first fragments of “a new paradigm” were already in view.
+“Findings may seem scattered ... and theories fragmented, though this is only
+because the master schemes—the eventual replacements of the secularization
+model—have not yet come into focus. Obviously, the successor volume to this
+one is waiting to be born,” he concluded (1985, 3).
+
+The new paradigm arrived as predicted, and we offer this book as the
+awaited “successor volume.” The new paradigm not only rejects each of the el-
+ements of the old paradigm outlined above, it proposes the precise opposite of
+each.
+
+Religion and Abnormal Psychology
+
+As to the claim that religion is harmful at the individual level, the new para-
+digm cites a huge, and growing literature that finds religion to be a reliable
+
+===== BOOK PAGE 32 =====
+
+source of better mental and even physical health (Ellison 1991; 1993; Pargament
+and Park 1995; Levin 1996; Idler and Kasl 1997a; 1997b). Two literature reviews,
+published nearly simultaneously in 1987, each pointed to the positive health
+effects of religious involvement, regardless of the age, sex, race, ethnicity, na-
+tionality, or time period of the population being studied (Jarvis and Northcutt
+1987; Levin and Schiller 1987). In a more recent review, Jeffrey S. Levin finds
+that the relationship still holds and suggests that the results generally point to a
+“protective epidemiologic effect of religiosity” (1996, 850).
+
+In the field of gerontology, the volume of research on religion and aging has
+grown so rapidly that a new periodical, the Journal of Religious Gerontology, has
+emerged, and existing publications have devoted special issues or sections to dis-
+cussion of the topic. Neal Krause reports that the number of scholarly papers
+and grant proposals submitted to major journals and funding agencies on this
+topic has also increased, with the sophistication and high quality of this re-
+search making it hard to ignore. “An impressive body of research indicates that
+elderly people who are involved in religion tend to enjoy better physical and
+mental health than older adults who are not as religious,” according to Krause
+(1997, S291).
+
+Chapter 2 will show that the data do not confirm claims that religion is often
+the cause and symptom of psychopathology. Indeed, the new paradigm directly
+contradicts the postulate that religion is rooted in irrationality.
+
+The Opiate Thesis
+
+That religion is harmful at the level of society is a political, not scientific, claim.
+Whereas the old paradigm was content to identify religion as the opium of the
+people, the new paradigm notes that religion is also often the “amphetamine”
+of the people, in that religion animated many medieval peasant and artisan re-
+bellions (Cohn 1961), generated repeated uprisings among the native peoples of
+Africa and North America against European encroachment (Wilson 1975), and
+recently served as a major center of mobilization against the tyrants of eastern
+Europe (Echikson 1990). Indeed, the whole notion that religion primarily serves
+to compensate the deprived and dispossessed has become untenable. The con-
+sensus among scholars rejects as “imaginary history” Engels’s notion that the
+early Christian movement was rooted in proletarian suffering. The facts force
+the conclusion that Christianity’s greatest early appeal was to the privileged
+classes (Judge 1960; Scroggs 1980; Stark 1996a). In similar fashion, since the
+early 1940s, many researchers have attempted to connect religiousness to social
+class, but their findings have been weak and inconsistent (see chapter 8). Conse-
+quently, the need for new theorizing about the role of religion in the political
+affairs of nations has been recognized (efforts in that direction can be found in
+Stark and Bainbridge 1985 and [1987] 1996, and we particularly refer the reader
+to the recent work of Gill 1998.
+
+===== BOOK PAGE 33 =====
+
+Against the Secularization Thesis
+
+Chapter 3 is devoted entirely to entombing the secularization thesis beneath a
+mountain of contrary fact. As a preview: first, there is no consistent relationship
+between religious participation and modernization (Finke 1992). Indeed, the
+very few significant, long-term declines in religious participation to be seen any-
+where in the world are greatly outnumbered by remarkable increases. What is
+needed is not a simple-minded theory of inevitable religious decline, but a the-
+ory to explain variation. Second, even in nations where religious participation
+has always been quite low, as in Europe, the overwhelming majority express
+firm belief in basic religious tenets and describe themselves as religious. It is
+perverse to describe a nation as highly secularized (as a few of our European
+colleagues do) when fully two-thirds or more say they are “a religious person,”
+and fewer than 5 percent say they are atheists. These points will be demon-
+strated fully in chapter 3. Finally, the spread of science cannot result in secular-
+ization, because science and religion are unrelated. Indeed, as we shall see in
+chapter 2, scientists are as religious as anyone else, and the more scientific their
+fields, the more religious American academics are.
+
+Seeking Religious Causes of Religious Phenomena
+
+Despite their frequent claims that religion is an epiphenomenon, the founders
+often postulated religious effects, not all of them bad. For example, theorists as
+diverse as Karl Marx and Herbert Spencer took it for granted that religion rein-
+forced the moral order. Although this placed it in league with the ruling classes,
+religion was nonetheless credited with sustaining honesty, charity, and temper-
+ance. The new paradigm is entirely compatible with the premise that religion
+has many effects, and a huge empirical literature finds that religious people are
+more likely to observe laws and norms, and that cities with higher rates of reli-
+gious participation consequently have lower rates of deviant and criminal be-
+havior (Stark and Bainbridge 1997). Where the old and new paradigms part
+company is over the causes of religion.
+
+The old paradigm directs social scientists to dig as deeply as necessary in or-
+der to uncover the “real” causes of religious phenomena. Thus, religious move-
+ments, for example, are always traced back to social causes such as war, finan-
+cial depressions (or booms), overpopulation, and the like. A successful religious
+revival campaign is invariably attributed to something that was upsetting
+people. In contrast, while the new paradigm accepts that religious phenomena
+may be caused by secular crises, it denies that secular social factors must under-
+lie religious phenomena. Analyzing the basis for the great success enjoyed by
+George Whitefield’s revival meetings in New England in the mid 1700s, those
+working within the new paradigm stress Whitefield’s effective marketing of a
+standard religious message as the basis for his successes, not “social conditions”
+(Butler 1982; 1990; Finke and Stark 1992; Lambert 1990; Smith 1983). Nor do
+
+===== BOOK PAGE 34 =====
+
+proponents of the new paradigm require that religious causes (or secular ones
+for that matter) be “material” as opposed to ideas and beliefs. Proponents of the
+new paradigm accept that religious doctrines per se often have consequences.
+For example, the “root causes” of efforts by the early Christians to nurse the
+sick during the great plagues that periodically swept the Roman Empire, in con-
+trast to their pagan neighbors, who largely shunned and abandoned stricken
+family members, were doctrinal: belief that death was not final and in the obli-
+gation to be one another’s keepers (McNeill 1976; Stark 1996a).
+
+Equally obvious contemporary instances of doctrinal causation can be seen
+by comparing various religious movements on the basis of their capacity to sus-
+tain leaders with sufficient authority. There are many bases for legitimate au-
+thority within organizations. However, when organizations stress doctrine, as all
+religious movements do, these doctrines must define the basis of leadership.
+Who may lead and how is leadership obtained? What powers are granted to
+leaders? What sanctions may leaders impose? These are vital matters, brought
+into clear relief by the many examples of groups that failed (or are failing) for
+lack of doctrines defining a legitimate basis for effective leadership.
+
+That doctrines can directly cause ineffective leadership is widely evident in
+contemporary New Age and “metaphysical” groups. If everyone is a “student,”
+and everyone’s ideas and insights are equally valid, then no one can say what
+must be done or who is to do what, when. The result is the existence of virtual
+nonorganizations—mere affinity or discussion groups incapable of action
+(Wagner 1983). In similar fashion, some of the early Christian gnostic groups
+could not sustain effective organizations because their fundamental doctrines
+prevented them from ever being anything more than a loose network of indi-
+vidual adepts, each pursuing secret knowledge through private, personal means
+(Pagels 1979; Williams 1996). In contrast, from the start, Christianity had doc-
+trines appropriate for an effective structure of authority inasmuch as Christ
+himself was believed to have selected his successors as head of the church.
+
+Thus, can one utilize religious doctrine as a causal factor vis-a-vis other reli-
+gious phenomena, both individual and organizational. It is, of course, logically
+possible to raise the issue of from whence particular doctrines came and why
+these, rather than some other doctrines, were adopted. We may grant the legiti-
+macy of such questions without promoting infinite regress or admitting that all
+fundamental causes are secular.
+
+Finally, to grant causal status to doctrines forces recognition that the most
+fundamental aspect of any religion is its conception of the supernatural. Many
+religious doctrines and related practices presuppose supernatural beings with
+certain characteristics, among them consciousness and virtue. For example, it
+would seem unavailing to appeal to an impersonal higher power such as the
+Tao, and quite risky to do so to the undependable and often wicked gods of the
+Greek pantheon. We expand on this matter in chapters 4 and 6.
+
+===== BOOK PAGE 35 =====
+
+Social Approaches
+
+As will be clear throughout the book, many of the most interesting and pressing
+questions facing the social scientific study of religion require that religion be
+conceived of as social rather than as psychological, as a property of groups or
+even of whole societies. It is this emphasis on the social as against the psycho-
+logical that is the most important feature of the new paradigm. To see more
+fully what is at issue here, consider the following questions, none of which can
+be reduced to psychology alone.
+
+Why is religious participation so low in most European nations and so high
+in the United States?
+
+Why are some Roman Catholic religious orders attracting new members,
+while others are not?
+
+Why are strict churches so much stronger than those that ask less of their
+members?
+
+Why do most sect movements fail?
+
+Why do cult movements thrive on the West Coast of Canada and the United
+States, and why are they even more successful in Europe?
+
+We offer answers to these and other such questions in subsequent chapters.
+In doing so, we of course utilize psychological assumptions and data as appro-
+priate—we do not think psychological states are unimportant or that data on
+individuals (such as survey studies) are useless. Rather, our concern is not to in-
+appropriately reduce group phenomena to individual traits, or to mistake atti-
+tudes for collective activity.
+
+If stressing the social aspect of religion is a hallmark of the new paradigm,
+its most innovative theoretical feature is to identify religion as a subsystem
+within the social system: a religious economy (Stark 1983; 1985).
+
+The Religious Economy
+
+Religious organizations do not exist in a vacuum, and they cannot therefore be
+studied in isolation from their sociocultural environments. Moreover, most of
+the time, for most religious organizations, a crucial aspect of that environment
+is religious—aspects of other religious organizations (including their doctrines),
+and aspects of the rules and norms governing religious activities. To facilitate
+analysis at this level of abstraction, we shall examine the religious life of soci-
+eties within an overall conceptual and theoretical model, which we identify as a
+religious economy. A religious economy is a subsystem of all social systems (see
+Parsons 1951). It encompasses all of the religious activity going on in any society.
+
+We use the term “economy” in order to clarify that, in terms of certain key
+elements, the religious subsystem of any society is entirely parallel to the subsys-
+tem involved with the secular (or commercial) economy: both involve the inter-
+
+===== BOOK PAGE 36 =====
+
+play of supply and demand for valued products. Religious economies consist of
+a market of current and potential followers (demand), a set of organizations
+(suppliers) seeking to serve that market, and the religious doctrines and prac-
+tices (products) offered by the various organizations. Our application of eco-
+nomic language to things often regarded as “sacred” is meant neither to offend
+nor as mere metaphor. Rather, we shall show the immense explanatory power
+that can be gained by applying elementary principles of economics to religious
+phenomena at the group or social level—an application pioneered by Adam
+Smith more than two centuries ago.
+
+As Smith recognized, and as we demonstrate at length in part 4, the most
+significant single feature of a religious economy is the degree to which it is un-
+regulated and therefore market-driven, as opposed to being regulated by the
+state in favor of monopoly. Herein lies the key to explaining variations in the
+“religiousness” of societies, for the founders of the social sciences were entirely
+wrong about the harmful effects of pluralism and religious competition. Rather
+than eroding the plausibility of all faiths, competition results in eager and
+efficient suppliers of religion, just as it does among suppliers of secular com-
+modities, and with the same results: far higher levels of overall “consumption.”
+
+This conclusion rests on the most basic assumption of all social science: that
+people try to select the most beneficial line of action. In this instance, they are
+most apt to respond to religions that make the most effective efforts to enlist
+them. In all other areas to social science, this first assumption is so taken for
+granted that it often goes unstated. But when it is applied to religious behavior
+it arouses the most militant rearguard action in defense of the old paradigm
+(Bruce 1993; Chaves 1995; Demerath 1995; Marwell 1995; Spickard 1997).
+Therefore, to conclude this chapter, we shall attempt to clarify what is at issue
+and to dispel any doubts that people are as rational in their religious behavior as
+they are in any other area of life.
+
+On Rationality
+
+All of the leading approaches to social theory share a common first premise or
+proposition. It has been stated in a great many ways, but each variant asserts
+the same insight: that when faced with choices, humans try to select the most
+rational or reasonable option. Some advocates of “Rational Choice Theory,”
+especially economists, limit their definition of rationality to the elegantly sim-
+ple proposition that humans attempt to maximize—to gain the most at the
+least cost (see Becker 1975; 1996; Iannaccone 1995b). One of the greatest
+virtues of this version is that it lends itself so well to inclusion in mathematical
+models, but that virtue may also be its primary shortcoming, for in their daily
+lives, humans tend to fall well short of its fulfillment. Of course, being sophisti-
+cated theorists, economists fully acknowledge human frailties such as “imper-
+fect memories,” “erroneous calculations,” and “drugs” (Becker 1996, 22). But
+
+===== BOOK PAGE 37 =====
+
+even if these qualifiers are made explicit, the principle of maximization strikes
+us as too precise.
+
+We prefer a formulation of the rationality axiom that softens and expands
+the maximization assumption. Just as those working in the area of artificial in-
+telligence have turned to models based on what they call “fuzzy logic” (Kosko
+1992), we acknowledge that human reasoning is often somewhat unsystematic
+and “intuitive,” and that maximization is often only partial and somewhat half-
+hearted. Indeed, aspects of laziness probably ought to be considered in the cal-
+culation of maximization. In any event, we shall adopt the more subjective and
+bounded conception of rationality, the one John Ferejohn (1991) identified as
+the “thick” model that has sustained a substantial theoretical literature going
+back at least as far as Max Weber (Simon 1957; March 1978; 1988; Boudon
+1993; Hechter and Kanazawa 1997). It seems worthwhile to consider some of
+the virtues of this approach.
+
+First of all, this conception of rationality recognizes that humans pursue a
+variety of rewards or goals and confront an array of potential costs. It is obvi-
+ous that many of the things human seek tend to be somewhat mutually exclu-
+sive, and “maximization” must consequently consist of the best fit among these
+conflicting ends. For example, some people’s best fit would be partial maximiza-
+tions of the satisfactions of parenting and those of career achievement. It was
+mainly to deal with the complexities of the pursuit of multiple and somewhat
+conflicting goals that Herbert Simon (1957) coined the word “satisficing” as a
+substitute for “maximizing.” That is, Simon combined the words “satisfy” and
+“suffice” to identify the tendency of humans to settle for a sufficient level of sat-
+isfaction. In addition to facing conflicting goals, humans also must function
+within limits, often quite severe, on their information and their available op-
+tions. Consequently, we feel it excessive to use the maximizing proposition. But,
+being equally reluctant to resort to a neologism such as satisficing, we shall
+adapt Simon’s later (1982) formulation of subjective rationality. As summed up
+by Raymond Boudon (1993, 10), subjective rationality applies to all human ac-
+tions that are based on what appear to the actor to be “good reasons,” reasons
+being “good” to the extent to which they “rest upon plausible conjectures.” But,
+whatever the good reasons for making choices, the imputation of rationality al-
+ways assumes the presence of subjective efforts to weigh the anticipated re-
+wards against the anticipated costs, although these efforts usually are inexact
+and somewhat casual.
+
+The subjective approach to rationality is entirely consistent with the axiom
+of symbolic interactionism that in order to understand behavior, we must know
+how an actor defines the situation (Mead 1934; Blumer 1969), for only from “in-
+side” can we assess the rationality—that is, the reasonableness—of a choice.
+As James S. Coleman has put it: “[M]uch of what is ordinarily described as
+nonrational or irrational is merely so because observers have not discovered the
+point of view of the actor, from which the action is rational” (1990, 18).
+
+===== BOOK PAGE 38 =====
+
+These considerations lead us to this formulation of the principle of human
+rationality: Within the limits of their information and understanding, restricted by available
+options, guided by their preferences and tastes, humans attempt to make rational choices.
+
+Let us analyze this sentence to see precisely what it does and does not mean.
+The first part of the sentence—within the limits of their information—recognizes
+that we can neither select choices if we do not know about them nor select the
+most beneficial choice if we have incorrect knowledge about the relative
+benefits of choices. The second part—within the limits of their ... understanding—
+acknowledges that people must make choices based on the set of principles, be-
+liefs, or theories they hold about how things work. These may, of course, be
+false, as the history of science demonstrates, but the rational person applies his
+or her principles, because these are, for the moment, the most “plausible con-
+jectures.” Finally, it is self-evident that people may only select from among avail-
+able options, although the full range of choices actually available may not be evi-
+dent to them.
+
+However, if humans all attempt to make rational choices, why is it that they
+do not always act alike? Why don’t people reared in the same culture all seek
+the same rewards? Because their choices are guided by their preferences and tastes.
+Preferences and tastes define what it is that the individual finds rewarding or
+unrewarding. Consequently, people may differ in what they want and how
+much they want it (Hechter 1994). This helps us understand not only why
+people do not all act alike but why it is possible for them to engage in ex-
+changes: to swap one reward for another.
+
+Of course, not all preferences and tastes are variable—clearly, there are
+some things that virtually everyone values, regardless of their culture: food,
+shelter, security, and affection being among them (Aberele et al. 1950). Obvi-
+ously, too, culture in general, and socialization in particular, will have a substan-
+tial impact on preferences and tastes. It is neither random nor a matter of
+purely personal taste whether someone prays to Allah or Shiva, or indeed,
+whether one prays at all. Still, the fact remains that even within any culture,
+there is substantial variation across individuals in their preferences and tastes.
+Some of this variation is also at least partly the result of socialization differ-
+ences—for example, we probably learn our preferences concerning highly
+liturgical services as children. But, a great deal of variation is so idiosyncratic
+that people have no idea how they came to like certain things. As the old adage
+says, “There’s no accounting for tastes.” Moreover, differences in tastes and
+preferences both facilitate exchanges, as already noted, and explain what often
+are rather remarkable differences in behavior, as we shall see.
+
+Finally, as already mentioned, the phrase that “humans attempt to make ra-
+tional choices” means that they will attempt to follow the dictates of reason in an effort to
+achieve their desired goals. Within the limits noted, this will involve some effort to
+maximize the net of rewards over costs. The word “attempt” is included to note
+that people don’t always act in entirely rational ways. Sometimes we act impul-
+
+===== BOOK PAGE 39 =====
+
+sively—in haste, passion, boredom, or anger (“I really didn’t stop to think
+about what I was doing”). But, most of the time normal human beings will
+choose what they perceive to be the more reasonable option, and whenever
+they do so, their behavior is fully rational, even if they are mistaken. For exam-
+ple, people buy stocks hoping to profit. If their stocks decline in value, it does
+not mean that they acted irrationally, only that they were wrong about which
+stocks to buy.
+
+This formulation also leaves explicit leeway for people to act in ways others
+would define as “unselfish” choices, but it leaves no leeway for altruism, if that
+term is defined as intentionally selecting a negative cost/benefit ratio purely for
+the benefit of others. Such a claim usually produces tales of heroism, of soldiers
+who held out to the end or about parents who rushed into burning buildings to
+try to save a child. Or, you may wonder, what about people like Mother Teresa
+who forgo a comfortable life to aid the sick and the poor? How are such people
+acting reasonably, let alone to maximize their personal rewards and minimize
+their personal costs? “The people who act out of a sense of duty or friendship,
+it is said, cannot be accounted rational and cannot be brought within the scope
+of [the] rational choice [proposition],” the British sociologist Anthony Heath
+comments. “Of all the fallacies [about rationality], this is the least excusable.
+Rationality has nothing to do with the goals which [people] pursue but only with
+the means they use to achieve them. When we ask whether someone is behaving
+rationally we ... are not asking whether he [or she] is choosing the ‘right’ goal”
+(Heath 1976, 79).
+
+As Heath implies, social scientists are fully aware of people such as Mother
+Teresa. But we also recognize that their behavior violates the principle of ra-
+tionality only if we adopt a very narrow, materialistic, and entirely egocentric
+definition of rewards and ignore the immense variety of preferences and tastes.
+Human life and culture are so rich because of the incredible variety of our
+preferences and tastes, of things we perceive as rewarding. There is no need to
+suggest that a parent has acted against his or her self-interest by rushing into a
+burning building. Rather, let us recognize that the ability of humans to regard
+the survival of a child as more rewarding than their own survival is a credit to
+the human spirit and to our capacity to love. To call that altruism and place it in
+opposition to rationality is to reduce noble behavior to crazy, irrational action.
+In fact, the “selfish” premise of rationality is humanistic in the fullest sense. It
+acknowledges our capacity to find rewards in our dreams, hopes, loves, and
+ideals.
+
+It is all the more amazing that social scientists have refused to extend the ra-
+tionality axiom to religion in light of the fact that religious teachers have always
+stressed maximizing behavior as the justification for faith—that belief is the
+most rewarding (and hence most reasonable) option. Blaise Pascal stated the
+maximizing axiom with an enthusiasm that not even an economist would dare:
+“All men seek happiness. There are no exceptions. However different the means
+
+===== BOOK PAGE 40 =====
+
+they employ, they all strive towards this goal.... This is the motive of every act
+of every man, including those who go and hang themselves” (Pensée no. 148;
+[1670] 1966, 45). Most of the world’s religious scriptures abound in the lan-
+guage of exchange:
+
+O Indra ... may plentiful libations of the people, and singing sages’ holy prayers
+rejoice thee ... thus may we be made partakers of the new favours that shall bring
+us profit.” (Rig Veda 10.89)
+
+Make for Me an altar of earth and sacrifice on it your burnt offerings and your
+sacrifices of well-being, your sheep and your oxen; in every place where I cause
+My name to be mentioned I will come to you and bless you. (Torah, Exod. 21:21)
+
+Verily, Allah helps one who helps Him. (Qur’an, sura 22:40)
+
+But to those men who honour me, concentrating on me alone, who are constantly
+disciplined, I bring gain and security (Bhagavad Gita 9.22).
+
+He that believeth and is baptized shall be saved. (Mark 16:16)
+
+And give glad tidings, O Muhammad, unto those who believe and do good works;
+that theirs are Gardens underneath which rivers flow. (Qur’an, sura 2:25)
+
+As this last quotation suggests, however, the major world religions not only
+promise rewards for devotion and belief in God, they also promise rewards for
+doing good to others. The best-known religious commands—including the Five
+Pillars of Islam and the Ten Commandments—offer explicit guidelines for ac-
+tion toward others as part of the obligation of the faithful, including actions that
+others might describe as altruistic: to sustain the needy and to avoid actions that
+may bring harm to others. And here, too, the language is that of exchange. In
+his remarkable analysis of the “commercial-theological” terms in the Qur’an,
+Charles Torrey emphasizes the prevalence of promises concerning moral equity:
+
+Allah is in standing account with every man. Each good work is counted in man’s
+favor, each bad deed is a debt. This reckoning is generally allowed to run during
+man’s lifetime, but must at last be settled, by full payment of all balances... Allah
+is of course the readiest of all reckoners. He not only keeps each man’s account
+with the greatest exactness, in preparation for the day of judgment, but is ready at
+any moment to confront believer or unbeliever with his standing. (Torrey 1892,
+8, 12) [1]
+
+Torrey goes on to note that Muslim historians commonly assume that it is an
+entirely adequate explanation of someone’s action to say “he did a thing ...
+counting on the future reward” (ibid., 13). In short, rational choosing is built
+into the very fabric of Islam, as it is with the other great world religions. We
+therefore concur with Max Weber’s observation that “religiously or magically
+motivated behavior is relatively rational behavior... It follows rules of experi-
+ence.... Thus, religious and magical behavior or thinking must not be set apart
+from the range of everyday purposive conduct” ([1922] 1993, 1).
+
+===== BOOK PAGE 41 =====
+
+Recognize, too, that the rationality proposition is only the starting assumption of
+most modern social science. Thus, while of immense importance, it offers very
+little in the way of theory. To say, for example, that people try to be rational
+even when making religious choices is little more than a slogan when we con-
+front the real explanatory tasks. Suppose we wish to explain why people select
+one church over another, or why they drop out of a religious movement follow-
+ing an initial period of enthusiasm. The rationality premise tells us to look for
+variations in payoffs or satisfactions, but no more than that, leaving the social
+scientist in the same position as a detective seeking motives in a murder case.
+The real work is yet to be accomplished.
+
+Moreover, in constructing theories of many aspects of religion, we ourselves
+have rarely mentioned rationality. Consequently, we object to being identified
+as “Rational Choice Theorists,” as if we were initiates of some theoretical
+“sect” of crypto economists unable to deal with the subtleties of religious reali-
+ties. We find nothing subtle in such hallowed fixtures of the old paradigm as the
+“irrational choice” theory of religion that traces everything to ignorance or psy-
+chopathology. Nor, as should have been clear from the preceding discussion, do
+we shrink from the obvious influences of socialization and culture as necessary
+aspects of any social theory. Indeed, this book can be classified as a work in the
+rational choice tradition to the same extent that the work of James S. Coleman,
+George Herbert Meade, Karl Marx (see Boudon 1993), or Talcott Parsons (see
+Johnson 1996) can be so identified, but not more. Although we do not give an
+inch in our assumption that religious choices are guided by reason to as great an
+extent as are secular choices, neither do we mistake the rationality premise for
+an adequate explanation even of individual behavior, let alone of large social
+processes.
+
+CONCLUSION
+
+These, then, are the elements of the new paradigm. In the chapters that follow,
+we pursue these fundamental assumptions to a great variety of conclusions,
+many of them not at all obvious. We are under no illusions that we have gotten
+everything right. There undoubtedly will be many revisions and a great many
+extensions to come—some from us, most from our colleagues and successors.
+But there is nothing illusory about a basic paradigm shift in the social scientific
+study of religion. A mountain of fact bars any return to the simple certitudes of
+the past.
